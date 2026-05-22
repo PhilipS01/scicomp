@@ -1,0 +1,11 @@
+* maxwell-wien-python
+V1 N001 N004 AC 10
+R1 N001 N002 1.5
+R2 0 N004 2
+R3 N001 N003 3
+R4 N003 N004 4
+L1 N002 0 60p
+C4 N003 N004 10p
+Vprobe N003 0 0
+.ac lin 1 50 50
+.end

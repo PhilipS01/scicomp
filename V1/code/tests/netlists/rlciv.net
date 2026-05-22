@@ -1,0 +1,9 @@
+* rlciv.net all elements used
+C1 N001 0 5p
+R1 N004 N001 3
+L1 N003 N002 4m
+I1 N002 N004 0.5m
+V1 0 N003 AC 10
+.ac lin 1 50 50
+.backanno
+.end

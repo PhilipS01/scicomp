@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+
+# Nested repo (not part of this project)
+louis_repo/
+
+# Python virtual envs
+.venv/
+venv/
+env/
+
+# Python caches / build
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/

@@ -1,0 +1,7 @@
+* testcase_nodes
+R1 N_01 0 2
+L1 P001 N_01 3m
+C1 N_02 P001 5p
+.ac lin 1 50 50
+.backanno
+.end
